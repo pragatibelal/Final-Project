@@ -1,0 +1,28 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: aliceblue;
+    text-align: center;
+    padding: 50px;
+
+}
+h1{
+    color: blue;
+
+}
+input,select,button{
+    padding: 10px;
+    font-size: 16px;
+    margin: 10px;
+    border-radius: 5px;
+    border: 1px solid black;
+}
+button{
+    background-color: rgb(8, 141, 250);
+    color: rgb(0, 0, 0);
+    border: none;
+}
+#result{
+    margin-top: 20px;
+    font-size: 20px;
+    color:green;
+}
